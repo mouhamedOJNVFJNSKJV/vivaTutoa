@@ -1,0 +1,15 @@
+Voici la premiere partie des modifs à faire: 
+1-Les vendeurs devraient pouvoir supprimer un produit et ainsi tout ce qui est lié à ce dernier. 
+2-La plateforme a un probleme d'affichage des images que ça soit les logo, photo de profile, photo de poste,bref tout sauf le logo. Mais aussi la gestion du cas ou il n'y a pas de photo de
+profil donné n'est pas bien geré je pense.
+3-Dans le menu, les postes sont mals disposé(positions des prix, image, non du produit,...) aussi la photo de profile de celui qui a crée le post devrait etre un cercle.Aussi, "monde" est 
+affiché deux fois et j'aimerai que ça soit enlevé. Il faut aussi gerer le cas ou le vendeur ne post pas de baniere de son produit, il ne doit pas etre posté temps qu'il n'est pas fais.
+L'affichage du poste dans le menu doit montrer: la baniere, la photo de profile du vendeur, son nom, le nom du produit, son prix, la durée depuis la création qui commence par 1d(un jour) 
+puis evolue vers m(mois) et y(année) et le bouton voir.
+4-Les produits sont supprimés quand on clique sur acheter or on peut cliquer sur acheter sans pour autant finir la transaction donc ce qui devrait etre fait est que quand un produit est en 
+transaction, on met la box(ensemble nom produit, prix, ...) du produit(dans la page home) en flou et avec une barre(en transaction) et quand c'est vendu on met (vendu).
+5-Le formulaire de création de produit n'est pas bien fait, il faudrait  seulement un champs titre, description, type de jeu, prix, la video et les images(banieres et autres cinq images).
+6-J'aimerai qu'on explique les regles de transaction aux utilisateurs vendeurs comme acheteur sans pour autant exposer la strategie de l'entreprise pour eviter que la concurrence nous copie.
+7-Integrer une page de chargement pour toutes les fois ou il y a passage d'une page à autre. La page de chargement doit etre des coleurs du sites.
+8-Ameliorer la page de configuration des moyens de paiement des vendeurs ainsi que la page d'achat des acheteurs car il y a certains champs qui se croises(il n'y a pas de marge) et quand
+j'appuie sur reinitialiser, les informations de paiement ne sont pas reinitialisés.
